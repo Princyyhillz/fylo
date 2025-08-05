@@ -1,0 +1,490 @@
+:root {
+    --primary-navy-800: hsl(219, 30%, 18%);
+    --primary-navy-850: hsl(217, 28%, 15%);
+    --primary-navy-900: hsl(218, 28%, 13%);
+    --primary-navy-950: hsl(216, 53%, 9%);
+    --accent-teal-200: hsl(176, 68%, 64%);
+    --accent-cyan-500: hsl(198, 60%, 50%);
+    --accent-red-500: hsl(0, 100%, 63%);
+    --neutral: hsl(0, 0%, 100%);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.4;
+    color: var(--neutral);
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Roboto", sans-serif;
+}
+
+main {
+    background-color: var(--primary-navy-900);
+}
+
+.hero {
+    width: 100%;
+    background-color: var(--primary-navy-850);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    width: 100%;
+    position: sticky;
+    left: 0;
+    top: 0;
+    background-color: var(--primary-navy-850);
+    z-index: 99999;
+}
+
+header .logo {
+    width: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .logo img {
+    width: 100%;
+}
+
+header nav ul {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    list-style: none;
+}
+
+header nav ul li a {
+    color: var(--neutral);
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+header nav ul li a:hover {
+    color: var(--accent-teal-200);
+}
+
+.hero-container {
+    text-align: center;
+    padding: 80px 0;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.hero-container .hero-content {
+    margin: auto;
+    max-width: 700px;
+}
+
+.hero-container .hero-content .hero-img {
+    width: 70%;
+    height: auto;
+    margin: 0 auto 50px;
+}
+
+.hero-container .hero-content .hero-img img {
+    width: 100%;
+}
+
+.hero-container .hero-content h1 {
+    font-size: 35px;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.hero-container .hero-content p {
+    width: 70%;
+    margin: 0 auto 20px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 35px;
+    font-weight: 600;
+    background: linear-gradient(135deg, var(--accent-teal-200), var(--accent-cyan-500));
+    color: var(--neutral);
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, var(--accent-cyan-500), var(--accent-teal-200));
+}
+
+.hero-bg {
+    position: absolute;
+    bottom: -15%;
+    left: 0;
+    width: 100%;
+    height: 75vh;
+    z-index: -1;
+    background: url("../images/bg-curvy-desktop.svg") no-repeat center center/cover;
+}
+
+@media (max-width: 900px) {
+    header {
+        padding: 30px;
+    }
+
+    .hero-container {
+        padding: 50px 20px;
+    }
+
+    .hero-bg {
+        background: url("../images/bg-curvy-mobile.svg") no-repeat center center/cover;
+    }
+}
+
+@media (max-width: 500px) {
+    header .logo {
+        width: 60px;
+    }
+
+    header nav ul {
+        gap: 10px;
+    }
+
+    header nav ul li a {
+        font-weight: 300;
+    }  
+
+    .hero-container .hero-content h1 {
+        font-size: 25px;
+    }
+
+    .hero-container .hero-content p {
+        width: 100%;
+    }
+}
+
+/* details */
+.details {
+    width: 100%;
+    padding: 40px 50px;
+
+}
+
+.details .details-row {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: auto;
+}
+
+.details .detail-card {
+    width: 48%;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.detail-img {
+    width: 23%;
+    margin: 0 auto 30px;
+}
+
+.details .detail-card:nth-child(2) .detail-img {
+    width: 20%;
+}
+
+.detail-img img {
+    width: 100%;
+}
+
+.detail-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 900px) {
+    .details {
+        padding: 40px 20px;
+
+    }
+
+    .details .details-row {
+        width: 90%;
+    }
+}
+
+@media (max-width: 500px) {
+    .details .details-row {
+        width: 100%;
+    }
+
+    .details .detail-card {
+        width: 100%;
+        padding: 30px 18px;
+        background-color: var(--primary-navy-800);
+    }
+}
+
+/* productive */
+.productive {
+    margin-top: 50px;
+    padding: 50px;
+}
+
+.productive-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.productive-col {
+    width: 47%;
+}
+
+.productive-img img {
+    width: 100%;
+}
+
+.productive-text h2 {
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.productive-text p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.productive-text a {
+    display: inline-flex;
+    gap: 5px;
+    align-items: center;
+    font-size: 15px;
+    color: var(--accent-teal-200);
+    text-decoration: none;
+    position: relative;
+    transition: 0.5s;
+}
+
+.productive-text a span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.productive-text a::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: var(--accent-teal-200);
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+
+.productive-text a:hover {
+    transform: translateX(10px);
+}
+
+@media (max-width: 900px) {
+    .productive {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 500px) { 
+    .productive-row {
+        flex-wrap: wrap;
+    }
+
+    .productive-col {
+        width: 100%;
+    }
+}
+
+/* testimonials */
+.testimonials {
+    width: 100%;
+    padding: 100px 50px 20px;
+}
+
+.testimonials-row {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1
+}
+
+.testimonial-card {
+    width: 31%;
+    padding: 25px 15px;
+    background-color: var(--primary-navy-800);
+}
+
+.quotes {
+    width: 35px;
+    display: block;
+    position: absolute;
+    top: -20px;
+    left: -15px;
+    z-index: -1;
+}
+
+.testimonial-card p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.testimonial-card .bio {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.testimonial-card .bio img {
+    width: 60px;
+    border-radius: 50%;
+}
+
+@media (max-width: 900px) {
+    .testimonials {
+        width: 100%;
+        padding: 100px 20px;
+    }
+
+    .testimonials-row {
+        width: 90%;
+        flex-wrap: wrap;
+    }
+
+    .testimonial-card {
+        width: 48%;
+        margin-bottom: 20px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .testimonial-card {
+        width: 100%;
+    }
+
+    .testimonial-card .bio img {
+        width: 40px;
+        border-radius: 50%;
+    }
+}
+
+/* access-section */
+.access-section {
+    width: 100%;
+    height: 100px;
+    position: relative;
+}
+
+.access {
+    width: 60%;
+    height: 300px;
+    padding: 50px 40px;
+    text-align: center;
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-navy-800);
+}
+
+.access h2 {
+   font-size: 28px;
+   margin-bottom: 20px;
+}
+
+.access p {
+    margin-bottom: 40px;
+}
+
+.access form {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px auto 0;
+}
+
+.access form input {
+    width: 65%;
+    padding: 12px 10px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    background-color: var(--neutral);
+}
+
+.access form button {
+    border: none;
+    cursor: pointer;
+}
+
+.access form button {
+    border: none;
+}
+
+@media (max-width: 900px) {
+    .access-section {
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    .access {
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+        text-align: center;
+        position: static;
+        top: 0;
+        left: 0;
+        transform: translateX(0);
+        margin: auto;
+    }
+
+    .access h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .access form {
+        width: 90%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .access form input {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .access form button {
+        width: 100%;
+    }
+}
